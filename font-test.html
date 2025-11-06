@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Font Test</title>
+    <style>
+        @font-face {
+            font-family: 'BellGothic';
+            src: url('./Fonts/BellGothic/BellGothic-light-fixed.ttf') format('truetype');
+            font-weight: 300;
+            font-style: normal;
+        }
+
+        @font-face {
+            font-family: 'BellGothic';
+            src: url('./Fonts/BellGothic/BellGothic-bold-fixed.ttf') format('truetype');
+            font-weight: bold;
+            font-style: normal;
+        }
+
+        @font-face {
+            font-family: 'Magda';
+            src: url('./Fonts/Magda/Magda Text Regular.otf') format('opentype');
+            font-weight: normal;
+            font-style: normal;
+        }
+
+        body {
+            padding: 40px;
+            background: #f5f5f0;
+        }
+
+        .test {
+            margin: 20px 0;
+            font-size: 24px;
+            padding: 20px;
+            background: white;
+        }
+
+        .bell-light {
+            font-family: 'BellGothic', sans-serif;
+            font-weight: 300;
+        }
+
+        .bell-bold {
+            font-family: 'BellGothic', sans-serif;
+            font-weight: bold;
+        }
+
+        .magda {
+            font-family: 'Magda', sans-serif;
+        }
+
+        .fallback {
+            font-family: Arial, sans-serif;
+        }
+    </style>
+</head>
+<body>
+    <h1>Font Loading Test</h1>
+
+    <div class="test bell-light">
+        Bell Gothic Light (300) - THE QUICK BROWN FOX
+    </div>
+
+    <div class="test bell-bold">
+        Bell Gothic Bold - THE QUICK BROWN FOX
+    </div>
+
+    <div class="test magda">
+        Magda Text Regular - The quick brown fox
+    </div>
+
+    <div class="test fallback">
+        Arial Fallback - THE QUICK BROWN FOX
+    </div>
+
+    <script>
+        // Check if fonts are loaded
+        document.fonts.ready.then(() => {
+            console.log('Fonts loaded:');
+            document.fonts.forEach(font => {
+                console.log(`- ${font.family} ${font.weight} ${font.style}`);
+            });
+        });
+
+        // Check for loading errors
+        document.fonts.addEventListener('loadingerror', (event) => {
+            console.error('Font loading error:', event);
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le Labo - Product Barcode Directory</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <img src="images/logo.png" alt="Le Labo" class="logo">
+            <p class="subtitle">PRODUCT BARCODE DIRECTORY</p>
+        </div>
+    </header>
+
+    <nav class="page-navigation">
+        <a href="index.html" class="nav-link active">Product Barcodes</a>
+        <a href="inventory.html" class="nav-link">Raw Materials</a>
+    </nav>
+
+    <div class="search-container container">
+        <input type="text" id="search-input" class="search-input" placeholder="Search products...">
+        <div id="search-results" class="search-results"></div>
+    </div>
+
+    <main class="container">
+        <section class="product-section">
+            <h2>DISCOVERY SIZE CLASSIC COLLECTION</h2>
+            <p class="section-subtitle">1.5ml Samples</p>
+            <div class="product-grid" id="classic-collection"></div>
+        </section>
+
+        <section class="product-section">
+            <h2>DISCOVERY SIZE CITY COLLECTION</h2>
+            <p class="section-subtitle">1.5ml Samples</p>
+            <div class="product-grid" id="city-collection"></div>
+        </section>
+
+        <section class="product-section">
+            <h2>SETS</h2>
+            <p class="section-subtitle">Discovery Sets & Travel Collections</p>
+            <div class="product-grid" id="sets"></div>
+        </section>
+
+        <section class="product-section">
+            <h2>ODDITIES</h2>
+            <p class="section-subtitle">Lifestyle Products</p>
+            <div class="product-grid" id="amenities"></div>
+        </section>
+
+        <section class="product-section">
+            <h2>HOME</h2>
+            <p class="section-subtitle">Diffusers & Home Fragrance</p>
+            <div class="product-grid" id="home"></div>
+        </section>
+
+        <section class="product-section">
+            <h2>GROOMING</h2>
+            <p class="section-subtitle">Personal Care</p>
+            <div class="product-grid" id="grooming"></div>
+        </section>
+    </main>
+
+    <!-- Modal for barcode display -->
+    <div id="barcode-modal" class="modal">
+        <div class="modal-content">
+            <span class="back-arrow" id="back-to-set" style="display: none;">←</span>
+            <span class="close">&times;</span>
+            <h2 id="product-name"></h2>
+            <div id="barcode-container">
+                <img id="barcode-image" src="" alt="Product Barcode">
+                <p id="barcode-number"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal for set products (nested selection) -->
+    <div id="set-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-set">&times;</span>
+            <h2 id="set-name"></h2>
+            <p class="modal-subtitle">Select a product to view barcode</p>
+            <div class="product-grid" id="set-products-grid"></div>
+        </div>
+    </div>
+
+    <script src="products.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

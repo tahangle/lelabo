@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le Labo - Raw Materials Inventory</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <img src="images/logo.png" alt="Le Labo" class="logo">
+            <p class="subtitle">RAW MATERIALS INVENTORY</p>
+        </div>
+    </header>
+
+    <nav class="page-navigation">
+        <a href="index.html" class="nav-link">Product Barcodes</a>
+        <a href="inventory.html" class="nav-link active">Raw Materials</a>
+    </nav>
+
+    <div class="search-container container">
+        <input type="text" id="search-input" class="search-input" placeholder="Search raw materials...">
+        <div id="search-results" class="search-results"></div>
+    </div>
+
+    <main class="container">
+        <section class="product-section">
+            <h2>FLUIDS</h2>
+            <p class="section-subtitle">Base Materials</p>
+            <div class="product-grid" id="fluids"></div>
+        </section>
+
+        <section class="product-section">
+            <h2>OILS CC</h2>
+            <p class="section-subtitle">Classic Collection Fragrance Oils</p>
+            <div class="product-grid" id="oils-cc"></div>
+        </section>
+
+        <section class="product-section">
+            <h2>OILS CE</h2>
+            <p class="section-subtitle">City Exclusives Fragrance Oils</p>
+            <div class="product-grid" id="oils-ce"></div>
+        </section>
+
+        <section class="product-section">
+            <h2>BOTTLES</h2>
+            <p class="section-subtitle">Packaging Components</p>
+            <div class="product-grid" id="bottles"></div>
+        </section>
+
+        <section class="product-section">
+            <h2>PUMPS</h2>
+            <p class="section-subtitle">Spray Components</p>
+            <div class="product-grid" id="pumps"></div>
+        </section>
+    </main>
+
+    <!-- Modal for barcode display -->
+    <div id="barcode-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2 id="product-name"></h2>
+            <div id="barcode-container">
+                <img id="barcode-image" src="" alt="Product Barcode">
+                <p id="barcode-number"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="inventory-data.js"></script>
+    <script src="inventory.js"></script>
+</body>
+</html>
