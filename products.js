@@ -49,7 +49,7 @@ const products = {
     ],
     home: [
         { name: "S26 Diffuser Oil", barcode: "barcodes/home/s26-diffuser-oil.png", barcodeNumber: "J0FN010000" },
-        { name: "Glass Bulb Diffuser", barcode: "barcodes/home/glass-bulb-diffuser.png", barcodeNumber: "J383011000" }
+        { name: "Glass Bulb Diffuser", barcode: "barcodes/home/glass-bulb-diffuser.png", barcodeNumber: "J383010000" }
     ],
     grooming: [
         { name: "Beard Oil", barcode: "barcodes/grooming/beard-oil.png", barcodeNumber: "J0HL010000" }
